@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — ABCP Tracker</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+  :root {
+    --black:#0a0a0a;--dark:#111111;--card:#1a1a1a;--border:#2a2a2a;
+    --green:#39ff14;--green-dim:#1a7a08;--white:#f0f0f0;--gray:#888;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;font-weight:300;min-height:100vh;padding:0 0 80px;}
+  .hero{background:var(--dark);border-bottom:1px solid var(--border);padding:40px 24px 32px;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(57,255,20,0.1) 0%,transparent 70%);pointer-events:none;}
+  .hero-label{font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--green);margin-bottom:8px;}
+  .hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,10vw,64px);line-height:0.95;color:var(--white);}
+  .hero h1 span{color:var(--green);}
+  .hero-sub{margin-top:12px;font-size:13px;color:var(--gray);}
+  .content{max-width:680px;margin:0 auto;padding:0 20px;}
+  .section{margin-top:36px;}
+  .section-header{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+  .section-title{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:0.05em;color:var(--white);}
+  .section-line{flex:1;height:1px;background:var(--border);}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:10px;}
+  p{font-size:14px;color:var(--gray);line-height:1.7;margin-bottom:10px;}
+  p:last-child{margin-bottom:0;}
+  strong{color:var(--white);font-weight:500;}
+  ul{margin:10px 0 10px 20px;display:flex;flex-direction:column;gap:8px;}
+  li{font-size:14px;color:var(--gray);line-height:1.6;}
+  .highlight{background:rgba(57,255,20,0.06);border:1px solid var(--green-dim);border-radius:10px;padding:16px 18px;margin-bottom:10px;}
+  .highlight p{color:var(--white);}
+  .updated{font-size:11px;color:var(--gray);letter-spacing:0.08em;text-transform:uppercase;margin-top:6px;}
+  .footer{margin-top:48px;text-align:center;font-size:11px;color:#333;letter-spacing:0.1em;text-transform:uppercase;}
+  a{color:var(--green);text-decoration:none;}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-label">ABCP Tracker</div>
+  <h1>PRIVACY<br /><span>POLICY</span></h1>
+  <div class="updated">Last updated: May 2026</div>
+  <div class="hero-sub">This app is a personal fitness tracking tool for U.S. Army personnel.</div>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Overview</div><div class="section-line"></div></div>
+    <div class="highlight">
+      <p><strong>ABCP Tracker is a personal-use application.</strong> It connects to your Whoop device to help you track your Army Body Composition Program (ABCP) readiness. We take your privacy seriously and collect only what is necessary to make the app work.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Data We Access</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>When you connect your Whoop account, we access the following data from the Whoop API:</p>
+      <ul>
+        <li><strong>Recovery Score</strong> — used to adjust your daily workout recommendation</li>
+        <li><strong>Sleep Performance</strong> — used to flag cortisol risk days that may impact your waist measurement</li>
+        <li><strong>Heart Rate Variability (HRV)</strong> — displayed as a readiness metric</li>
+        <li><strong>Resting Heart Rate</strong> — displayed as a readiness metric</li>
+        <li><strong>Strain Score</strong> — displayed as a daily activity metric</li>
+        <li><strong>Calories Burned</strong> — used to calculate your real daily calorie deficit</li>
+        <li><strong>Basic Profile</strong> — your Whoop user ID and email, used to identify your account</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p>You also manually enter the following data in the app:</p>
+      <ul>
+        <li><strong>Food logs</strong> — meals and calorie counts you log yourself</li>
+        <li><strong>Body measurements</strong> — weight (lbs) and waist circumference (inches)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">How We Use Your Data</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>Your data is used exclusively to power the following features within the app:</p>
+      <ul>
+        <li>Calculating your daily calorie deficit (Whoop calories burned minus food logged)</li>
+        <li>Generating a daily ABCP Readiness Score (0–100)</li>
+        <li>Adjusting your workout plan based on your Whoop recovery score</li>
+        <li>Predicting your tape test readiness date based on your waist measurement trend</li>
+        <li>Displaying weekly progress charts for weight and waist</li>
+        <li>Flagging low sleep nights that may increase cortisol and slow belly fat loss</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Data Storage</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>Your data is stored in a private <strong>Supabase</strong> database associated with your personal deployment of this app. This is not a shared service — your data is stored in your own database instance and is not accessible by anyone else.</p>
+      <p>Whoop access tokens are stored securely and are used solely to make authorized API requests on your behalf. They are never shared with third parties.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Data Sharing</div><div class="section-line"></div></div>
+    <div class="card">
+      <p><strong>We do not sell, share, or distribute your data to any third party.</strong></p>
+      <p>Your Whoop data, food logs, and body measurements are never used for advertising, analytics, research, or any purpose other than displaying information back to you within the app.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Data Retention & Deletion</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>You can delete your data at any time by removing your records from the app or by deleting your Supabase database entirely. You can also revoke the app's access to your Whoop account at any time through the <a href="https://app.whoop.com" target="_blank">Whoop app</a> under Connected Apps settings.</p>
+      <p>Revoking access immediately invalidates your access tokens and prevents any further data retrieval from Whoop.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Security</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>All data is transmitted over HTTPS. Whoop OAuth tokens are stored securely and refreshed automatically. Row-level security is enabled on the database so data is only accessible by the authenticated user.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Personal Use</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>ABCP Tracker is a personal-use tool built for individual Army personnel to track their readiness toward AR 600-9 body composition standards. It is not a commercial product and is not affiliated with the U.S. Army or Whoop.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header"><div class="section-title">Contact</div><div class="section-line"></div></div>
+    <div class="card">
+      <p>If you have any questions about this privacy policy or how your data is handled, you can reach out directly through the app or by contacting the app owner.</p>
+    </div>
+  </div>
+
+  <div class="footer">ABCP Tracker · Personal Use · AR 600-9 2026</div>
+</div>
+
+</body>
+</html>
